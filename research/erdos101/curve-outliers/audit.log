@@ -1,0 +1,4 @@
+'CurveOutliers.touching_card_le' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurveOutliers.deletion_bound' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurveOutliers.four_lines_deletion' depends on axioms: [propext, Classical.choice, Quot.sound]
+'CurveOutliers.littleO_transfer' depends on axioms: [propext, Classical.choice, Quot.sound]

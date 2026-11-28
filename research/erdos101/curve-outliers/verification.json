@@ -1,0 +1,26 @@
+{
+  "source": "CurveOutliers.lean",
+  "sha256": "B11B5AD6B7CCE28E5AA25116CCC6110B46B79A04113C3687CBDAAA7FF1058515",
+  "checkedSourceSha256": "B11B5AD6B7CCE28E5AA25116CCC6110B46B79A04113C3687CBDAAA7FF1058515",
+  "lean": "4.33.1",
+  "formalConjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "mathlib": "0df444a360eaa60ab8c11dca51a86af692955474",
+  "result": "accepted by local Lean kernel",
+  "declarations": [
+    "CurveOutliers.touching_card_le",
+    "CurveOutliers.deletion_bound",
+    "CurveOutliers.four_lines_deletion",
+    "CurveOutliers.littleO_transfer"
+  ],
+  "axioms": [
+    "propext",
+    "Classical.choice",
+    "Quot.sound"
+  ],
+  "sourceNormalization": "Only line endings and final newline normalized; otherwise identical to the checked source",
+  "limitations": [
+    "The published algebraic incidence theorem is not formalized here",
+    "The fourBlocks representation has not been formally identified with upstream linesWithPointsFor",
+    "The unrestricted Erdos101 conjecture and anchor concentration step remain unresolved"
+  ]
+}
